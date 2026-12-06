@@ -303,6 +303,20 @@
   .foot a { color: var(--ink2); text-decoration: none; font-weight: 600; }
   .foot a:hover { color: var(--ink); text-decoration: underline; }
   .legal-note { margin-top: 18px; font-size: 13px; line-height: 1.6; color: var(--ink3); }
+  /* ---- Design pass: room for the hero phones (and their shadow) at every width ---- */
+  @media (min-width: 901px) { .hero-art { height: 664px; } }
+  @media (max-width: 900px) and (min-width: 481px) {
+    .hero-art { height: 610px; }
+    .hero-art .phone { width: 250px; border-radius: 38px; }
+    .hero-art .phone img { border-radius: 30px; }
+  }
+  /* Store buttons on phones: side by side from about 375px, equal full-width rows below that */
+  @media (max-width: 480px) {
+    .hero-art { height: 476px; }
+    .stores { gap: 10px; }
+    .store { flex: 1 1 auto; justify-content: center; padding: 0 16px 0 14px; gap: 10px; }
+    .store b { font-size: 17px; }
+  }
 </style>
 </head>
 <body>
