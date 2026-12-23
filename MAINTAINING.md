@@ -63,10 +63,11 @@ JSON-LD block in `<head>` must say the same thing; change both together.
 There is no getinchly.com mailbox, and none is needed. Every page, the app and the store
 listings use `info@snapmeasureai.com`, so the domain needs no MX records.
 
-## After the apps are live
+## Store links
 
-Paste the two store links into the `STORES` constant at the bottom of `index.html`. Until then
-the store buttons read "Coming soon".
+Both apps are live (Android first, iPhone December 23, 2026). The two store buttons appear twice in
+`index.html` as plain links, and the same addresses are in the JSON-LD block, the FAQ and `README.md`.
+SnapMeasureAI's site has its own Inchly page, https://snapmeasureai.com/glp-1-tracker-app/, which links here.
 
 ## When the app changes
 

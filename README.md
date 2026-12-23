@@ -126,7 +126,10 @@ More answers on the [support page](https://getinchly.com/support/).
 
 <div align="center">
 
-**Coming soon to the App Store and Google Play.**
+**Free on iPhone and Android.**
+
+[![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-000000?style=for-the-badge&logo=apple)](https://apps.apple.com/app/inchly-glp-1-shot-tracker/id6839243862)
+[![Get it on Google Play](https://img.shields.io/badge/Get%20it%20on-Google%20Play-1F8657?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.getinchly.app)
 
 [![Visit getinchly.com](https://img.shields.io/badge/Visit-getinchly.com-1F8657?style=for-the-badge)](https://getinchly.com)
 [![Support](https://img.shields.io/badge/Support-info%40snapmeasureai.com-2B2238?style=for-the-badge)](https://getinchly.com/support/)
