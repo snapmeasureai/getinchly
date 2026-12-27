@@ -12,6 +12,7 @@ third-party requests.
 | `privacy/` | Privacy Policy, including the Consumer Health Data Privacy Policy (`#health`) |
 | `terms/` | Terms of Use |
 | `support/` | Help and support (the App Store "Support URL") |
+| `dexa-scan-glp-1/` | DEXA guide with the fat vs. lean calculator. Its FAQ is in the page and in its JSON-LD; change both together |
 | `assets/` | App icon, screenshots, social image, and the Fraunces heading font (SIL Open Font License, see `assets/fraunces-OFL.txt`) |
 | `CNAME` | `getinchly.com`, for GitHub Pages |
 | `robots.txt`, `sitemap.xml` | For search engines; update `<lastmod>` in the sitemap when a page changes |

@@ -77,6 +77,7 @@
     "https://getinchly.com/assets/shots/today.webp",
     "https://getinchly.com/assets/shots/body.webp",
     "https://getinchly.com/assets/shots/log-dose.webp",
+    "https://getinchly.com/assets/shots/dexa.webp",
     "https://getinchly.com/assets/shots/progress-level.webp"
    ],
    "featureList": [
@@ -85,6 +86,7 @@
     "Weight, side effects and food noise tracking",
     "Protein and water goals",
     "3D body scan from two photos with waist, hip and chest measurements",
+    "DEXA scan results in 3D, with fat and lean change between scans",
     "Estimated medication level chart",
     "Doctor report and CSV export"
    ],
@@ -139,6 +141,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Prop your phone up, step back and follow the voice timer: one photo from the front, one from the side. The photos and your height are sent, encrypted, to our scanning service, which processes them in memory to make your 3D body and measurements and never saves them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I add my DEXA scan results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, for free. Add the PDF, a screenshot or a photo of your DEXA report, or type the numbers in. Inchly reads it on your phone, shows your body fat by part in 3D, and works out how much of what you lost since your last DEXA was fat."
      }
     },
     {
@@ -413,6 +423,21 @@
 
       <div class="feature flip">
         <div class="copy">
+          <span class="eyebrow">DEXA scans</span>
+          <h2>Had a DEXA? See if it was fat</h2>
+          <p class="lead">Add your DEXA report and see your body fat by part in 3D. Add the next one and Inchly shows how much of what you lost was fat, and how much was lean.</p>
+          <ul>
+            <li>From the PDF, a screenshot, a photo, or typed in</li>
+            <li>Read on your phone, and never uploaded</li>
+            <li>Free, with or without a body scan</li>
+          </ul>
+          <p style="margin:18px 0 0">New to DEXA? Try the <a href="/dexa-scan-glp-1/">fat vs. muscle loss calculator</a>.</p>
+        </div>
+        <div class="shot tint-sun"><div class="phone"><img src="/assets/shots/dexa.webp" alt="DEXA scan results in Inchly: body fat percent for the trunk, arms and legs on a 3D body" width="600" height="1183" loading="lazy" decoding="async"></div></div>
+      </div>
+
+      <div class="feature">
+        <div class="copy">
           <span class="eyebrow">Inchly Plus</span>
           <h2>Know your medication level <span class="plus">PLUS</span></h2>
           <p class="lead">An estimate of how much medication is working in your body, day by day, from your logged doses and the medication’s published half-life.</p>
@@ -424,7 +449,7 @@
         <div class="shot tint-dose"><div class="phone"><img src="/assets/shots/progress-level.webp" alt="The estimated medication level chart" width="600" height="1183" loading="lazy" decoding="async"></div></div>
       </div>
 
-      <div class="feature">
+      <div class="feature flip">
         <div class="copy">
           <span class="eyebrow">Inchly Plus</span>
           <h2>Watch your body change in 3D <span class="plus">PLUS</span></h2>
@@ -438,7 +463,7 @@
         <div class="shot tint-leaf"><div class="phone"><img src="/assets/shots/progress.webp" alt="Your journey in 3D: six monthly scans blended into one replay" width="600" height="1183" loading="lazy" decoding="async"></div></div>
       </div>
 
-      <div class="feature flip">
+      <div class="feature">
         <div class="copy">
           <span class="eyebrow">Progress</span>
           <h2>Weight loss, dose by dose</h2>
@@ -483,6 +508,7 @@
             <li>Protein and water, plus fiber and calories if you like</li>
             <li>One 3D body scan a month</li>
             <li>Your first and latest scans side by side in 3D</li>
+            <li>Your DEXA results in 3D, with fat and lean change</li>
             <li>Milestones and a share card</li>
             <li>Home screen widgets, backup, and Apple Health on iPhone</li>
           </ul>
@@ -513,6 +539,7 @@
         <details><summary>Can Inchly track inches lost, not just weight?</summary><p>Yes. On a <span class="nb">GLP-1</span> the scale can stall while your waist keeps shrinking. The body scan measures your waist, hips, chest, thighs and arms from two photos taken at home, so you can see the inches you lose over time.</p></details>
         <details><summary>Do I need an account?</summary><p>No. There is no sign-up. Everything you log is kept on your phone. To move to a new phone, save a backup file in Settings and restore it on the new phone.</p></details>
         <details><summary>How does the body scan work?</summary><p>Prop your phone up, step back and follow the voice timer: one photo from the front, one from the side. The photos and your height are sent, encrypted, to our scanning service, which processes them in memory to make your 3D body and measurements and never saves them.</p></details>
+        <details><summary>Can I add my DEXA scan results?</summary><p>Yes, for free. Add the PDF, a screenshot or a photo of your DEXA report, or type the numbers in. Inchly reads it on your phone, shows your body fat by part in 3D, and works out how much of what you lost since your last DEXA was fat.</p></details>
         <details><summary>Is Inchly on iPhone and Android?</summary><p>Yes. Inchly is a free app for iPhone and Android phones. Get it on the <a href="https://apps.apple.com/app/inchly-glp-1-shot-tracker/id6839243862" rel="noopener">App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.getinchly.app" rel="noopener">Google Play</a>.</p></details>
         <details><summary>Is Inchly medical advice?</summary><p>No. Inchly is a personal log to help you see your patterns. It doesn’t tell you when or how much to take. Always follow your prescriber’s instructions.</p></details>
       </div>
@@ -542,6 +569,7 @@
         <a href="/privacy/">Privacy Policy</a>
         <a href="/privacy/#health">Consumer Health Data Privacy Policy</a>
         <a href="/terms/">Terms of Use</a>
+        <a href="/dexa-scan-glp-1/">DEXA on a GLP-1</a>
         <a href="/support/">Support</a>
         <a href="mailto:info@snapmeasureai.com">info@snapmeasureai.com</a>
       </nav>

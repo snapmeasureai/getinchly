@@ -7,7 +7,7 @@
   Then see your body change in 3D, from two photos at home.
 
 [![Visit getinchly.com](https://img.shields.io/badge/Visit-getinchly.com-1F8657?style=for-the-badge)](https://getinchly.com)
-[![iPhone and Android](https://img.shields.io/badge/iPhone_%26_Android-Coming_soon-6A54D6?style=for-the-badge)](https://getinchly.com/#download)
+[![iPhone and Android](https://img.shields.io/badge/iPhone_%26_Android-Free_download-6A54D6?style=for-the-badge)](https://getinchly.com/#download)
 [![Free, no account](https://img.shields.io/badge/Free-No_account_needed-2B2238?style=for-the-badge)](https://getinchly.com/#plans)
 </div>
 
@@ -48,6 +48,11 @@ On a GLP-1, the scale can stall while your body keeps changing. Most trackers on
 - Your body in 3D in seconds, with your waist, hips and chest measured on it
 - Your first and latest scans side by side, free
 
+### 🦴 DEXA results
+- Add your DEXA report from a PDF, a screenshot or a photo, read on your phone
+- Your body fat by part in 3D, and how much of what you lost was fat
+- A free [fat vs. muscle loss calculator](https://getinchly.com/dexa-scan-glp-1/) on the site
+
 ### 📈 Progress
 - Your weight trend with every dose change marked
 - Milestones and a shareable progress card
@@ -63,8 +68,9 @@ On a GLP-1, the scale can stall while your body keeps changing. Most trackers on
 | Weight, side effects, food noise, protein and water | ✓ | ✓ |
 | 3D body scan | 1 a month | Unlimited |
 | First and latest scans side by side | ✓ | ✓ |
+| DEXA results in 3D, with fat and lean change | ✓ | ✓ |
 | Estimated medication level, day by day | | ✓ |
-| Any two scans overlaid, and a map of where you changed | | ✓ |
+| Any two scans side by side, and a map of where you changed | | ✓ |
 | Your journey in 3D: every scan in one replay | | ✓ |
 | How each dose step went, and your goal date | | ✓ |
 | Doctor report (PDF) and CSV export | | ✓ |
@@ -85,7 +91,7 @@ Semaglutide (Ozempic®, Wegovy®, the Wegovy® pill, Rybelsus®), tirzepatide (Z
 |---|---|
 | 🔒 **No account** | No sign-up, no email, no password. Open the app and start. |
 | 📱 **On your phone** | Doses, weight, side effects and scans stay on your phone. Back them up to a file you control. |
-| 🗑️ **Photos deleted** | Body scan photos are processed to make your scan, then deleted. Never used for training. |
+| 🗑️ **Photos never saved** | Body scan photos are processed in memory to make your scan and never saved. Never used for training. |
 | 🚫 **No ads, no trackers** | No advertising or analytics code in the app, and nothing to sell. |
 
 Read the full [Privacy Policy](https://getinchly.com/privacy/) and [Consumer Health Data Privacy Policy](https://getinchly.com/privacy/#health).
