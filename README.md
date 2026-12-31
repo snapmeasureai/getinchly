@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://getinchly.com"><img width="1024" alt="Inchly: your GLP-1 journey, inch by inch. Shots, weight, side effects and a 3D body scan." src="assets/og.jpg" /></a>
+  <a href="https://getinchly.com"><img width="1024" alt="Inchly: see your body change in 3D. A 3D body scan from two photos, in everyday clothes." src="assets/inchly-3d-body-scan-1200x630.jpg" /></a>
 
-  <h3>The GLP-1 tracker that shows the inches the scale misses.</h3>
+  <h3>The 3D body scan app for weight loss and GLP-1.</h3>
 
-  Log your shots, weight and side effects in seconds.<br>
-  Then see your body change in 3D, from two photos at home.
+  Take two photos at home, in everyday clothes, and see your body in 3D.<br>
+  Track your weight, your measurements and your GLP-1 in one place.
 
 [![Visit getinchly.com](https://img.shields.io/badge/Visit-getinchly.com-1F8657?style=for-the-badge)](https://getinchly.com)
 [![iPhone and Android](https://img.shields.io/badge/iPhone_%26_Android-Free_download-6A54D6?style=for-the-badge)](https://getinchly.com/#download)
@@ -14,25 +14,38 @@
 ---
 
 <p align="center">
-  <img width="100%" alt="Four Inchly screens: the Today screen with the next shot countdown, logging a Zepbound dose with the suggested injection site, two 3D body scans side by side with the waist down 5 inches, and the estimated medication level chart." src="assets/readme/screens.png" />
+  <img width="100%" alt="Four Inchly screens: two 3D body scans side by side with the waist down 5 inches, the weight chart with a goal line, DEXA results on a 3D body, and logging a Zepbound dose with the suggested injection site." src="assets/readme/screens-body-scan.png" />
 </p>
 
 ---
 
 ## Why Inchly
 
-On a GLP-1, the scale can stall while your body keeps changing. Most trackers only see the number on the scale. Inchly tracks everything around your medication, **and** measures what the scale can't: your waist, hips, chest, thighs and arms, on your own 3D body.
+Inchly measures your waist, hips, chest, thighs and arms from two photos, and shows them on your own 3D body. You don't need skin-tight clothes, a special suit or a tape measure.
 
-- **Every dose, on time**: log a shot in two taps, get reminded on the day, and rotate injection sites
-- **How you really feel**: side effects, food noise, protein and water in a quick daily check-in
-- **The inches you lose**: a 3D body scan from two photos, no tape measure and no studio
+- **3D body scan**: two photos at home, in everyday clothes
+- **Weight and measurements together**: your weight trend, your goal and your scans in one place
+- **Progress photos**: front and side, saved only on your phone
+- **Your GLP-1 too, if you take one**: doses, reminders, injection sites, side effects and food noise
 - **Private by design**: no account, no cloud, no ads. Your log stays on your phone
 
 ---
 
 ## Features
 
-### 💉 Shots and pills
+### 📏 3D body scan
+- Prop up your phone and follow the voice timer: one photo from the front, one from the side
+- Your body in 3D in seconds, with your waist, hips and chest measured on it
+- Everyday clothes are fine, and fitted clothes work best
+- Your first and latest scans side by side, free
+
+### 📈 Progress
+- Your weight trend with every dose change marked
+- Progress photos: save them with any scan, only on your phone, and see them side by side with Plus
+- Milestones and a shareable progress card
+- Apple Health on iPhone, if you turn it on
+
+### 💉 GLP-1 shots and pills
 - Weekly and daily GLP-1 medications, injections or pills
 - A countdown to your next dose, with a reminder on the day
 - Injection site rotation that suggests where to go next
@@ -43,20 +56,10 @@ On a GLP-1, the scale can stall while your body keeps changing. Most trackers on
 - Food noise, from quiet to loud
 - Protein and water goals that fill up as you go
 
-### 📏 3D body scan
-- Prop up your phone and follow the voice timer: one photo from the front, one from the side
-- Your body in 3D in seconds, with your waist, hips and chest measured on it
-- Your first and latest scans side by side, free
-
 ### 🦴 DEXA results
 - Add your DEXA report from a PDF, a screenshot or a photo, read on your phone
 - Your body fat by part in 3D, and how much of what you lost was fat
 - A free [fat vs. muscle loss calculator](https://getinchly.com/dexa-scan-glp-1/) on the site
-
-### 📈 Progress
-- Your weight trend with every dose change marked
-- Milestones and a shareable progress card
-- Apple Health on iPhone, if you turn it on
 
 ---
 
@@ -64,14 +67,16 @@ On a GLP-1, the scale can stall while your body keeps changing. Most trackers on
 
 | | **Free** | **Inchly Plus** |
 |---|:---:|:---:|
-| Dose log, reminders and site rotation | ✓ | ✓ |
-| Weight, side effects, food noise, protein and water | ✓ | ✓ |
 | 3D body scan | 1 a month | Unlimited |
 | First and latest scans side by side | ✓ | ✓ |
+| Save progress photos with each scan | ✓ | ✓ |
+| Weight, protein and water | ✓ | ✓ |
 | DEXA results in 3D, with fat and lean change | ✓ | ✓ |
-| Estimated medication level, day by day | | ✓ |
+| GLP-1 dose log, reminders, site rotation, side effects and food noise | ✓ | ✓ |
 | Any two scans side by side, and a map of where you changed | | ✓ |
+| Progress photos side by side | | ✓ |
 | Your journey in 3D: every scan in one replay | | ✓ |
+| Estimated medication level, day by day | | ✓ |
 | How each dose step went, and your goal date | | ✓ |
 | Doctor report (PDF) and CSV export | | ✓ |
 
@@ -90,8 +95,8 @@ Semaglutide (Ozempic®, Wegovy®, the Wegovy® pill, Rybelsus®), tirzepatide (Z
 | Our promise | What it means |
 |---|---|
 | 🔒 **No account** | No sign-up, no email, no password. Open the app and start. |
-| 📱 **On your phone** | Doses, weight, side effects and scans stay on your phone. Back them up to a file you control. |
-| 🗑️ **Photos never saved** | Body scan photos are processed in memory to make your scan and never saved. Never used for training. |
+| 📱 **On your phone** | Scans, weight, doses and side effects stay on your phone. Back them up to a file you control. |
+| 🗑️ **Photos never saved** | Body scan photos are processed in memory to make your scan and never saved on our servers. Never used for training. |
 | 🚫 **No ads, no trackers** | No advertising or analytics code in the app, and nothing to sell. |
 
 Read the full [Privacy Policy](https://getinchly.com/privacy/) and [Consumer Health Data Privacy Policy](https://getinchly.com/privacy/#health).
@@ -103,13 +108,25 @@ Read the full [Privacy Policy](https://getinchly.com/privacy/) and [Consumer Hea
 <details>
 <summary><b>Is Inchly free?</b></summary>
 <br>
-Yes. Logging your doses, weight and side effects, reminders and one body scan a month are free, with no time limit. Inchly Plus is optional.
+Yes. One body scan a month, your weight log, DEXA results and the GLP-1 dose log with reminders are free, with no time limit. Inchly Plus is optional.
 </details>
 
 <details>
 <summary><b>Can Inchly track inches lost, not just weight?</b></summary>
 <br>
 Yes. The body scan measures your waist, hips, chest, thighs and arms from two photos taken at home, so you can see the inches you lose over time.
+</details>
+
+<details>
+<summary><b>What should I wear for the scan?</b></summary>
+<br>
+Everyday clothes like jeans and a T-shirt work. Fitted clothes with your shirt tucked in give the best results. Skip baggy clothes, because they hide your shape.
+</details>
+
+<details>
+<summary><b>Do I need to be on a GLP-1?</b></summary>
+<br>
+No. The body scan, weight log, charts and DEXA results all work without a medication.
 </details>
 
 <details>
@@ -134,7 +151,7 @@ More answers on the [support page](https://getinchly.com/support/).
 
 **Free on iPhone and Android.**
 
-[![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-000000?style=for-the-badge&logo=apple)](https://apps.apple.com/app/inchly-glp-1-shot-tracker/id6839243862)
+[![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-000000?style=for-the-badge&logo=apple)](https://apps.apple.com/app/id6839243862)
 [![Get it on Google Play](https://img.shields.io/badge/Get%20it%20on-Google%20Play-1F8657?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.getinchly.app)
 
 [![Visit getinchly.com](https://img.shields.io/badge/Visit-getinchly.com-1F8657?style=for-the-badge)](https://getinchly.com)

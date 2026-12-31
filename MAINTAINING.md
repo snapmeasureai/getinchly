@@ -54,9 +54,12 @@ After the site is live on https://getinchly.com:
 2. Bing Webmaster Tools: "Import from Google Search Console" (this also covers DuckDuckGo and
    Yahoo, which use Bing's index).
 
-SEO notes: the homepage title is 45 characters and the description 136 (Google shows about
+SEO notes: the homepage title is 49 characters and the description 154 (Google shows about
 50–60 and 150–160 before cutting). Keep "GLP-1" with a plain hyphen in text, not a
-non-breaking one, so it matches what people type. The FAQ in the page and the FAQ in the
+non-breaking one, so it matches what people type. Since December 30, 2026 the site leads with the
+3D body scan for weight loss, and GLP-1 tracking comes second, to match the store listings. The homepage aims at "3D body scan app",
+"body scan app for weight loss" and "progress photos"; SnapMeasureAI's Inchly page aims at "GLP-1 weight loss
+tracker app", so the two pages don't compete. The FAQ in the page and the FAQ in the
 JSON-LD block in `<head>` must say the same thing; change both together.
 
 ## Email
